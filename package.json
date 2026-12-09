@@ -1,0 +1,28 @@
+{
+  "name": "embed-preview",
+  "version": "1.0.0",
+  "description": "Local Discord, X/Twitter, Threads, LinkedIn, and Google SERP embed simulator + meta tag fixer.",
+  "type": "module",
+  "main": "./src/parser.js",
+  "types": "./types/index.d.ts",
+  "bin": {
+    "embed-preview": "./bin/embed-preview.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "opengraph",
+    "og-image",
+    "seo",
+    "discord-embed",
+    "twitter-card",
+    "nextjs",
+    "preview",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
